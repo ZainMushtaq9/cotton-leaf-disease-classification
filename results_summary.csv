@@ -1,0 +1,8 @@
+model,train_acc,cv_mean,cv_std,cv_folds,val_acc,val_macro_f1,seconds,test_acc,test_macro_f1
+"LogisticRegression (multinomial, C=1.0, class_weight=balanced)",1.0,0.8308,0.0316,"0.882, 0.8447, 0.8261, 0.8137, 0.7875",0.8605,0.8539,3.2,,
+"SVM RBF (C=10, gamma=scale, class_weight=balanced)",1.0,0.888,0.0251,"0.9068, 0.9255, 0.8696, 0.882, 0.8562",0.9128,0.9166,1.0,,
+"RandomForest (300 trees, class_weight=balanced_subsample)",1.0,0.9328,0.0254,"0.9441, 0.9627, 0.8944, 0.9503, 0.9125",0.9535,0.9524,18.2,0.9191,0.9203
+"ExtraTrees (300 trees, class_weight=balanced)",1.0,0.9266,0.0221,"0.9379, 0.9503, 0.8944, 0.9441, 0.9062",0.9419,0.9424,9.9,,
+"XGBoost (200 trees, depth 6, lr 0.05, subsample 0.8)",1.0,0.9116,0.0349,"0.913, 0.9689, 0.8758, 0.9255, 0.875",0.9419,0.9414,135.4,,
+"HistGradientBoosting (200 iters, lr 0.05, class_weight=balanced)",1.0,0.9216,0.0242,"0.9255, 0.9627, 0.8944, 0.9255, 0.9",0.9477,0.9463,1265.7,,
+kNN (k=5),0.9154,0.8159,0.0237,"0.8447, 0.8012, 0.795, 0.8447, 0.7937",0.8547,0.8472,0.9,,
