@@ -46,3 +46,9 @@ The dataset files stay OUT of the repo: 420 MB of images, far over the 25 MB web
 ## How to run
 
 Open the notebook and run all cells. It needs the dataset in `data/` (see above) and the usual scientific Python stack (numpy, pandas, scikit-learn, matplotlib, Pillow, imagehash). The full run takes about 11 minutes, most of it the duplicate hashing and the feature extraction. Expected headline: RandomForest test accuracy 0.9191 (n = 173), CV 0.9328 ± 0.0254, demo 3 of 3.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Cotton Leaf Disease Classification](https://zainmushtaq9.github.io/projects/cotton-leaf-disease-classification.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
